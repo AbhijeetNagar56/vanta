@@ -1,0 +1,14 @@
+/home/gokuu/Documents/work/software dev/hello-dev/app/frontend/jet/build/linux/x64/debug/bundle/jet
+/home/gokuu/Documents/work/software dev/hello-dev/app/frontend/jet/build/linux/x64/debug/bundle/data/icudtl.dat
+/home/gokuu/Documents/work/software dev/hello-dev/app/frontend/jet/build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so
+/home/gokuu/Documents/work/software dev/hello-dev/app/frontend/jet/build/linux/x64/debug/bundle/data/flutter_assets/NativeAssetsManifest.json
+/home/gokuu/Documents/work/software dev/hello-dev/app/frontend/jet/build/linux/x64/debug/bundle/data/flutter_assets/kernel_blob.bin
+/home/gokuu/Documents/work/software dev/hello-dev/app/frontend/jet/build/linux/x64/debug/bundle/data/flutter_assets/FontManifest.json
+/home/gokuu/Documents/work/software dev/hello-dev/app/frontend/jet/build/linux/x64/debug/bundle/data/flutter_assets/version.json
+/home/gokuu/Documents/work/software dev/hello-dev/app/frontend/jet/build/linux/x64/debug/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/gokuu/Documents/work/software dev/hello-dev/app/frontend/jet/build/linux/x64/debug/bundle/data/flutter_assets/shaders/stretch_effect.frag
+/home/gokuu/Documents/work/software dev/hello-dev/app/frontend/jet/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin
+/home/gokuu/Documents/work/software dev/hello-dev/app/frontend/jet/build/linux/x64/debug/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/home/gokuu/Documents/work/software dev/hello-dev/app/frontend/jet/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES.Z
+/home/gokuu/Documents/work/software dev/hello-dev/app/frontend/jet/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES
+/home/gokuu/Documents/work/software dev/hello-dev/app/frontend/jet/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin.json
